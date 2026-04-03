@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Scanner</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+
+            /* Sky blue + green gradient */
+            background: linear-gradient(135deg,#87CEEB,#98FB98);
+        }
+        .container{
+            background:white;
+            padding:40px;
+            border-radius:15px;
+            width:400px;
+            margin:auto;
+            box-shadow:0px 0px 20px rgba(0,0,0,0.2);
+        }
+
+        h1{
+            color:#2c3e50;
+        }
+
+        input[type=file]{
+            margin-top:20px;
+        }
+
+        button{
+            margin-top:20px;
+            padding:12px 25px;
+            border:none;
+            border-radius:8px;
+            background:#28a745;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#218838;
+        }
+
+        .scan-icon{
+            font-size:40px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💊 Medicine Scanner</h1>
+
+<p>Upload your medicine image</p>
+
+<form action="/scan" method="post" enctype="multipart/form-data">
+
+<input type="file" name="image">
+
+<br>
+
+<button type="submit">Scan Medicine</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
